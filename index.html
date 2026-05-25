@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profesionální pneuservis pro těžkou techniku. Specializujeme se na obutí traktorů, kombajnů, lesních harvestorů, jeřábů a stavebních strojů. Rychlý mobilní servis přímo v terénu.">
+    <meta name="keywords" content="pneuservis těžké techniky, obutí traktorů, přezouvání kombajnů, pneumatiky stavební stroje, mobilní pneuservis, lesní harvestory, jeřábové pneumatiky, vulkanizace">
+    <meta name="author" content="Pneuservis Majšajdr">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.pneuservis-majsajdr.cz/">
+    <meta property="og:title" content="Pneuservis Majšajdr | Obutí a servis těžké techniky">
+    <meta property="og:description" content="Specializovaný pneuservis pro zemědělskou, lesní a stavební techniku. Přezutí traktorů, kombajnů, harvestorů i jeřábů. Mobilní pneuservis k dispozici.">
+    <meta property="og:image" content="assets/hero_tire.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.pneuservis-majsajdr.cz/">
+    <meta property="twitter:title" content="Pneuservis Majšajdr | Obutí a servis těžké techniky">
+    <meta property="twitter:description" content="Specializovaný pneuservis pro zemědělskou, lesní a stavební techniku. Přezutí traktorů, kombajnů, harvestorů i jeřábů. Mobilní pneuservis k dispozici.">
+    <meta property="twitter:image" content="assets/hero_tire.png">
+
+    <title>Pneuservis Majšajdr | Obutí a servis těžké techniky</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoRepair",
+      "name": "Pneuservis Majšajdr",
+      "image": "https://www.pneuservis-majsajdr.cz/assets/hero_tire.png",
+      "@id": "https://www.pneuservis-majsajdr.cz/#local-business",
+      "url": "https://www.pneuservis-majsajdr.cz/",
+      "telephone": "+420494534315",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Pelclovo nábřeží 460",
+        "addressLocality": "Rychnov nad Kněžnou",
+        "postalCode": "516 01",
+        "addressCountry": "CZ"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.167590,
+        "longitude": 16.273308
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "07:30",
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "13:00",
+          "closes": "16:00"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+420494534315",
+        "contactType": "customer service",
+        "areaServed": "CZ",
+        "availableLanguage": "Czech"
+      },
+      "description": "Specializovaný pneuservis pro těžkou techniku. Obouváme a servisujeme traktory, kombajny, lesní harvestory, stavební stroje a jeřáby."
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo" id="logo-link">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-icon" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 2"/>
+                    <circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                    <path d="M12 2V6M12 18V22M2 12H6M18 12H22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                </svg>
+                <div class="logo-text">
+                    <span class="brand-name">MAJŠAJDR</span>
+                    <span class="brand-sub">PNEUSERVIS</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu" aria-label="Hlavní navigace">
+                <ul>
+                    <li><a href="#services" class="nav-link">Služby</a></li>
+                    <li><a href="#equipment" class="nav-link">Vybavení</a></li>
+                    <li><a href="#about" class="nav-link">O nás</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+420494534315" class="phone-cta btn btn-outline" id="header-phone-btn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                    <span>+420 494 534 315</span>
+                </a>
+                <button class="burger-btn" id="burger-btn" aria-expanded="false" aria-controls="nav-menu" aria-label="Otevřít menu">
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                    <span class="burger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero" style="background-image: linear-gradient(rgba(13, 15, 18, 0.85), rgba(13, 15, 18, 0.95)), url('assets/hero_tire.png');">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge" id="hero-badge">Specializovaný servis pro těžkou techniku</span>
+                <h1 class="hero-title">Obouváme stroje, které posouvají svět</h1>
+                <p class="hero-subtitle">Kompletní pneuservisní služby pro zemědělskou, lesní a stavební techniku. Přezouváme traktory, kombajny, harvestory i jeřáby. Rychle, profesionálně a s moderním vybavením.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary btn-lg" id="hero-cta-primary">Nezávazná poptávka</a>
+                    <a href="tel:+420494534315" class="btn btn-secondary btn-lg" id="hero-cta-secondary">
+                        <span class="pulse-indicator"></span>
+                        Servisní linka: +420 494 534 315
+                    </a>
+                </div>
+            </div>
+            <div class="hero-features grid grid-3">
+                <div class="hero-feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <h3>Špičkové vybavení</h3>
+                    <p>Dílna disponuje automatickou myčkou a montážními stroji pro šetrný a přesný servis.</p>
+                </div>
+                <div class="hero-feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                    </div>
+                    <h3>Záruka kvality</h3>
+                    <p>Pracujeme výhradně s certifikovaným materiálem a záplatami značky REMA TIP TOP.</p>
+                </div>
+                <div class="hero-feature-card">
+                    <div class="feature-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <h3>Rychlé odbavení</h3>
+                    <p>Chápeme důležitost času v sezóně. Držíme se sjednaných termínů bez zbytečných prostojů.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Co přezouváme</span>
+                <h2 class="section-title">Kompletní portfolio služeb pro těžký segment</h2>
+                <div class="accent-line"></div>
+                <p class="section-subtitle">Disponujeme technikou a zkušenostmi pro manipulaci s koly o průměru ráfku až do 56 palců a hmotnosti stovek kilogramů.</p>
+            </div>
+
+            <div class="services-grid grid grid-2">
+                
+                <!-- Card 1: Zemědělská technika -->
+                <div class="service-card" id="service-agro">
+                    <div class="service-card-image">
+                        <!-- Custom SVG Overlay showing agricultural machine visual styling -->
+                        <div class="icon-backdrop">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="6" cy="18" r="3"></circle>
+                                <circle cx="18" cy="18" r="4"></circle>
+                                <path d="M3 15h18v1H3zm6 0v-4c0-1.1.9-2 2-2h4c1.1 0 2 .9 2 2v4m-5.5-6v-2h3v2"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Zemědělská technika</h3>
+                        <p class="service-desc">Zajišťujeme kompletní obutí a opravy pro veškerou agrární techniku. Pracujeme s ohledem na minimalizaci utužení půdy (správné nahuštění, nízkotlaké pneu).</p>
+                        <ul class="service-list">
+                            <li><span class="bullet"></span><strong>Traktory všech výkonových tříd</strong> (včetně duálních montáží)</li>
+                            <li><span class="bullet"></span><strong>Kombajny a řezačky</strong> (širokoprofilové a flotační pneumatiky)</li>
+                            <li><span class="bullet"></span><strong>Secí stroje, vleky a fekály</strong></li>
+                            <li><span class="bullet"></span>Optimalizace tlaku a plnění pneumatik kapalinou</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Stavební technika -->
+                <div class="service-card" id="service-construction">
+                    <div class="service-card-image">
+                        <div class="icon-backdrop">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 22h20M5 17h14M19 17V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v12m8-14v8m-4-6h8m-8 4h8"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Stavební technika</h3>
+                        <p class="service-desc">Stavební stroje pracují v nejnáročnějších podmínkách plných ostrého kamení a suti. Dodáváme extrémně odolné EM/OTR pneumatiky a zajišťujeme jejich rychlý servis.</p>
+                        <ul class="service-list">
+                            <li><span class="bullet"></span><strong>Kolová rypadla, bagry a nakladače</strong></li>
+                            <li><span class="bullet"></span><strong>Kloubové dempry a těžké sklápěče</strong></li>
+                            <li><span class="bullet"></span>Pneumatiky pro smykem řízené nakladače (Bobcat atd.)</li>
+                            <li><span class="bullet"></span>Ochrana proti průpichu (polyuretanová výplň pneu)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: Lesní technika -->
+                <div class="service-card" id="service-forestry">
+                    <div class="service-card-image">
+                        <div class="icon-backdrop">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2L2 22h20L12 2zm0 4l6 12H6L12 6z"></path>
+                                <path d="M12 12v6M10 14h4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Lesní technika</h3>
+                        <p class="service-desc">Lesní stroje čelí pařezům a extrémním svahům. Nabízíme obutí s ocelovým nárazníkem (steel belted) pro harvestory a vyvážecí soupravy.</p>
+                        <ul class="service-list">
+                            <li><span class="bullet"></span><strong>Lesní harvestory a forwardery</strong></li>
+                            <li><span class="bullet"></span><strong>Lesní kolové traktory (LKT)</strong> a vyvážečky</li>
+                            <li><span class="bullet"></span>Montáž a servis kol se zesílenými ráfky a lesními řetězy</li>
+                            <li><span class="bullet"></span>Vulkanizace hlubokých řezů v oblasti bočnice</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 4: Jeřáby a speciální stroje -->
+                <div class="service-card" id="service-special">
+                    <div class="service-card-image">
+                        <div class="icon-backdrop">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10h-8V3l9 7zM3 14h18M3 14v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6M3 14V6a2 2 0 0 1 2-2h4"></path>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="service-card-content">
+                        <h3>Jeřáby & Těžká logistika</h3>
+                        <p class="service-desc">Obouváme mobilní jeřáby s vysokými nároky na index nosnosti a rychlosti. Dále zajišťujeme pneuservis pro letištní a těžkou manipulační techniku.</p>
+                        <ul class="service-list">
+                            <li><span class="bullet"></span><strong>Mobilní autojeřáby</strong> (vysokorychlostní průmyslové pneu)</li>
+                            <li><span class="bullet"></span><strong>Kontejnerové a přístavní zakladače</strong></li>
+                            <li><span class="bullet"></span>Opravy velkých průmyslových pneumatik a ráfků</li>
+                            <li><span class="bullet"></span>Statické i dynamické vyvažování těžkých kol</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Passenger Cars Banner -->
+            <div class="passenger-cars-banner">
+                <div class="banner-icon-wrapper">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"></path>
+                        <circle cx="7" cy="17" r="2"></circle>
+                        <circle cx="17" cy="17" r="2"></circle>
+                        <path d="M13 17H9"></path>
+                    </svg>
+                </div>
+                <div class="banner-text">
+                    <h4>Přezouváme také osobní a užitková vozidla</h4>
+                    <p>Ačkoliv je naše hlavní specializace zaměřena na těžkou zemědělskou a stavební techniku, pro naše partnery i veřejnost samozřejmě zajišťujeme kompletní pneuservisní služby pro osobní automobily, SUV a dodávky.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Equipment Section -->
+    <section class="equipment-section" id="equipment">
+        <div class="container grid grid-2">
+            <div class="equipment-image-container">
+                <div class="equipment-image-grid">
+                    <div class="equipment-image-item full-width">
+                        <img src="assets/tire_changer.png" alt="Profi elektrohydraulická zouvačka pneumatik na traktory a těžké stroje" class="rounded-image shadow-lg" loading="lazy">
+                        <div class="image-label">Zouvačka kol do 56"</div>
+                    </div>
+                    <div class="equipment-image-item">
+                        <img src="assets/drester-monza.jpg" alt="Profesionální myčka kol Drester GP10 Monza" class="rounded-image shadow-lg" loading="lazy">
+                        <div class="image-label">Drester GP10 Monza</div>
+                    </div>
+                    <div class="equipment-image-item">
+                        <img src="assets/Geodyna-7750p.png" alt="Počítačová vyvažovačka Hofmann Geodyna 7750" class="rounded-image shadow-lg" loading="lazy">
+                        <div class="image-label">Hofmann Geodyna 7750</div>
+                    </div>
+                </div>
+            </div>
+            <div class="equipment-content">
+                <span class="section-label">Špičkové zázemí</span>
+                <h2 class="section-title">Technologické vybavení, které zvládne cokoliv</h2>
+                <div class="accent-line"></div>
+                <p>Bezpečnost a spolehlivost těžké techniky začíná u správné montáže a perfektní čistoty. Naše dílna je vybavena nejmodernějšími stroji pro komplexní přípravu a přezouvání nadrozměrných kol.</p>
+                
+                <div class="tech-item">
+                    <div class="tech-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <div class="tech-info">
+                        <h4>Elektrohydraulický montážní stroj do 56"</h4>
+                        <p>Zouvačka s automatickým upínáním a rotací, schopná bezpečně demontovat a montovat pneumatiky o průměru kola až 2500 mm a šířce 1500 mm.</p>
+                    </div>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22a7 7 0 0 0 7-7c0-4.3-7-11-7-11S5 10.7 5 15a7 7 0 0 0 7 7z"></path></svg>
+                    </div>
+                    <div class="tech-info">
+                        <h4>Automatická myčka kol Drester GP10 Monza</h4>
+                        <p>Špičková myčka určená pro těžká nákladní a průmyslová kola. Důkladně a šetrně očišťuje pneumatiky i disky od hrubých nečistot před vyvážením, čímž zajišťujeme absolutní přesnost měření a šetříme ráfky.</p>
+                    </div>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                    </div>
+                    <div class="tech-info">
+                        <h4>Bezkontaktní 3D vyvažovačka Hofmann Geodyna 7750</h4>
+                        <p>Profesionální diagnostický přístroj pro osobní, SUV a užitková vozidla. Nabízí plně automatické 3D snímání parametrů kola (Geodata®), bezkontaktní detekci počtu paprsků a přesné laserové zacílení závaží (easyWeight™). Patentovaný program HSP umožňuje diskrétní ukrytí závaží za paprsky kola. Stroj disponuje elektromechanickým upínáním Power Clamp™ a je certifikován pro autorizované servisy značek Mercedes-Benz, BMW, VW, Volvo či Renault.</p>
+                    </div>
+                </div>
+
+                <div class="tech-item">
+                    <div class="tech-icon-wrapper">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+                    </div>
+                    <div class="tech-info">
+                        <h4>Vulkanizační lis pro termoplastické opravy</h4>
+                        <p>Termopresy pro opravy průrazů a řezů bočnic za tepla. Tímto způsobem dokážeme zachránit pneumatiky, které by jinak musely být vyřazeny, a ušetřit zákazníkům desítky tisíc korun.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sections separator -->
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="grid grid-2">
+                <div class="about-text">
+                    <span class="section-label">O naší firmě</span>
+                    <h2 class="section-title">Partner na kterého se můžete spolehnout</h2>
+                    <div class="accent-line"></div>
+                    <p>Pneuservis Majšajdr vznikl jako reakce na chybějící specializované služby pro těžkou kolovou techniku na Rychnovsku a v přilehlém regionu. Naším cílem je poskytovat rychlý, vysoce profesionální servis, který šetří drahocenný čas zemědělců a stavebních firem během jejich klíčových sezón.</p>
+                    <p>Díky investicím do špičkového vybavení a pravidelnému proškolování našich mechaniků garantujeme bezchybné provedení práce i u těch nejsložitějších typů pneumatik. Nabízíme také poradenství při výběru vhodného obutí pro optimalizaci provozních nákladů Vašeho vozového parku.</p>
+                </div>
+                <div class="about-stats grid grid-2">
+                    <div class="stat-card">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Let zkušeností v oboru</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">2 500+</div>
+                        <div class="stat-label">Přezutých těžkých kol</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label">Sezónní pohotovost</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Spokojených partnerů</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Kde nás najdete</span>
+                <h2 class="section-title">Kontaktní informace a poptávka</h2>
+                <div class="accent-line"></div>
+            </div>
+
+            <div class="contact-grid grid grid-12">
+                
+                <!-- Contact info (5 cols) -->
+                <div class="contact-info-col col-5">
+                    <div class="info-block">
+                        <h3>Pobočka a dílna</h3>
+                        <p class="address-paragraph">
+                            <strong>Pneuservis Majšajdr</strong><br>
+                            Pelclovo nábřeží 460<br>
+                            516 01 Rychnov nad Kněžnou<br>
+                            Česká republika
+                        </p>
+                        <p class="billing-details">
+                            IČO: 11076216
+                        </p>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Rychlé spojení</h3>
+                        <ul class="contact-links-list">
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                                <a href="tel:+420494534315" class="contact-link">+420 494 534 315</a>
+                            </li>
+                            <li>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <a href="mailto:asa@wo.cz" class="contact-link">asa@wo.cz</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-block">
+                        <h3>Otevírací doba</h3>
+                        <table class="hours-table">
+                            <tr>
+                                <td>Pondělí - Pátek</td>
+                                <td>07:30 - 12:00 | 13:00 - 16:00</td>
+                            </tr>
+                            <tr>
+                                <td>Sobota</td>
+                                <td class="highlight-closed">Zavřeno</td>
+                            </tr>
+                            <tr>
+                                <td>Neděle</td>
+                                <td class="highlight-closed">Zavřeno</td>
+                            </tr>
+                        </table>
+                        <p class="season-note"><em>* V období jarních a podzimních prací nabízíme nonstop pohotovost pro smluvní zákazníky.</em></p>
+                    </div>
+                </div>
+
+                <!-- Contact form (7 cols) -->
+                <div class="contact-form-col col-7">
+                    <div class="form-wrapper">
+                        <h3>Nezávazná poptávka / Dotaz</h3>
+                        <p>Máte zájem o nacenění pneumatik nebo potřebujete objednat servis? Vyplňte formulář a my se vám ozveme zpět.</p>
+                        
+                        <form id="poptavka-form" class="inquiry-form">
+                            <div class="form-row grid grid-2">
+                                <div class="form-group">
+                                    <label for="name">Jméno a příjmení / Firma *</label>
+                                    <input type="text" id="name" name="name" required placeholder="Jan Novák">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Telefonní číslo *</label>
+                                    <input type="tel" id="phone" name="phone" required placeholder="+420 601 234 567">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">E-mailová adresa *</label>
+                                <input type="email" id="email" name="email" required placeholder="novak@email.cz">
+                            </div>
+
+                            <div class="form-row grid grid-2">
+                                <div class="form-group">
+                                    <label for="machinery-type">Typ stroje</label>
+                                    <select id="machinery-type" name="machinery-type">
+                                        <option value="traktor">Zemědělský traktor</option>
+                                        <option value="kombajn">Kombajn / Řezačka</option>
+                                        <option value="stavebni">Stavební stroj / Bagr</option>
+                                        <option value="jerab">Jeřáb</option>
+                                        <option value="jiny">Jiný těžký stroj</option>
+                                        <option value="osobni">Osobní vůz / SUV / Dodávka</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="tire-size">Rozměr pneu (pokud znáte)</label>
+                                    <input type="text" id="tire-size" name="tire-size" placeholder="např. 650/85 R38">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Zpráva (popis problému, požadované služby) *</label>
+                                <textarea id="message" name="message" rows="4" required placeholder="Dobrý den, potřebuji přezout zadní kola u traktoru John Deere..."></textarea>
+                            </div>
+
+                            <div class="form-group checkbox-group">
+                                <input type="checkbox" id="consent" name="consent" required>
+                                <label for="consent">Souhlasím se zpracováním osobních údajů za účelem vyřízení poptávky *</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Odeslat poptávku</button>
+                            <div class="form-feedback" id="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Visual Map Placeholder (Styled Map Component) -->
+            <div class="map-container" id="map">
+                <div class="map-placeholder-overlay">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <h4>Pelclovo nábřeží 460, 516 01 Rychnov n. Kn.</h4>
+                    <p>Dílna se nachází na Pelclově nábřeží v Rychnově nad Kněžnou, s vynikající dopravní dostupností pro těžkou techniku.</p>
+                    <a href="https://mapy.cz/zakladni?q=Pelclovo%20n%C3%A1b%C5%99e%C5%BE%C3%AD%20460%2C%20Rychnov%20nad%20Kn%C4%9B%C5%BEnou" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-light">Navigovat přes Mapy.cz</a>
+                </div>
+                <!-- Real Embed Map iframe with lazy loading for SEO/Performance -->
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2545.9863486161474!2d16.270732576391444!3d50.16759007943801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x470e0f80bc03db4b%3A0xc07cfbfae074ee28!2sPelclovo%20n%C3%A1b%C5%99e%C5%BE%C3%AD%20460%2C%20516%2001%20Rychnov%20nad%20Kn%C4%9B%C5%BEnou!5e0!3m2!1scs!2scz!4v1716624940000!5m2!1scs!2scz" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Poloha Pneuservis Majšajdr"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid grid grid-4">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-icon"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 2"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="2"/><path d="M12 2V6M12 18V22M2 12H6M18 12H22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+                    <div class="logo-text">
+                        <span class="brand-name">MAJŠAJDR</span>
+                        <span class="brand-sub">PNEUSERVIS</span>
+                    </div>
+                </a>
+                <p class="brand-description">Specializovaný pneuservis pro těžkou techniku na Rychnovsku. Spolehlivý partner pro zemědělce a stavební firmy.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Rychlé odkazy</h4>
+                <ul>
+                    <li><a href="#services">Naše služby</a></li>
+                    <li><a href="#equipment">Technické vybavení</a></li>
+                    <li><a href="#about">O naší firmě</a></li>
+                    <li><a href="#contact">Kontakt a poptávka</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-services-links">
+                <h4>Co přezouváme</h4>
+                <ul>
+                    <li><a href="#services">Pneumatiky na traktory</a></li>
+                    <li><a href="#services">Flotační pneu kombajnů</a></li>
+                    <li><a href="#services">Pneumatiky pro harvestory</a></li>
+                    <li><a href="#services">Pneumatiky na stavební stroje</a></li>
+                    <li><a href="#services">Jeřábové pneumatiky</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-emergency">
+                <h4>Sezónní pohotovost</h4>
+                <p>Během žní a setí držíme nonstop servis pro smluvní zákazníky na našem telefonním čísle.</p>
+                <a href="tel:+420494534315" class="emergency-phone">
+                    <span class="pulse-indicator pulse-danger"></span>
+                    +420 494 534 315
+                </a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copy-text">&copy; 2026 Pneuservis Majšajdr. Všechna práva vyhrazena.</p>
+                <div class="footer-meta-links">
+                    <a href="#">Ochrana osobních údajů</a>
+                    <span>|</span>
+                    <a href="#">Prohlášení o přístupnosti</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
