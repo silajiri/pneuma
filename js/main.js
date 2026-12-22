@@ -47,7 +47,7 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // 4. Contact Form Handler (Mock Submission)
+    // 4. Contact Form Handler (otevře předvyplněný e-mail)
     if (inquiryForm) {
         inquiryForm.addEventListener('submit', (e) => {
             e.preventDefault();
@@ -60,7 +60,6 @@ document.addEventListener('DOMContentLoaded', () => {
             const name = document.getElementById('name').value.trim();
             const phone = document.getElementById('phone').value.trim();
             const email = document.getElementById('email').value.trim();
-            const machineryType = document.getElementById('machinery-type').value;
             const tireSize = document.getElementById('tire-size').value.trim();
             const message = document.getElementById('message').value.trim();
             const consent = document.getElementById('consent').checked;
@@ -80,36 +79,22 @@ document.addEventListener('DOMContentLoaded', () => {
                 return;
             }
 
-            // Disable button & change text to show progress
-            formSubmitBtn.disabled = true;
-            const originalBtnText = formSubmitBtn.textContent;
-            formSubmitBtn.textContent = 'Odesílám poptávku...';
+            // Web nemá server, který by poptávku přijal. Připraví se proto e-mail,
+            // který zákazník odešle ze svého poštovního programu.
+            const machinerySelect = document.getElementById('machinery-type');
+            const body = [
+                `Jméno / firma: ${name}`,
+                `Telefon: ${phone}`,
+                `E-mail: ${email}`,
+                `Typ stroje: ${machinerySelect.options[machinerySelect.selectedIndex].text}`,
+                `Rozměr pneu: ${tireSize || 'neuvedeno'}`,
+                '',
+                message
+            ].join('\r\n');
+            window.location.href = `mailto:asa@wo.cz?subject=${encodeURIComponent('Poptávka z webu – ' + name)}&body=${encodeURIComponent(body)}`;
 
-            // Simulate server network latency (1.5 seconds)
-            setTimeout(() => {
-                // Success action
-                formFeedback.textContent = 'Děkujeme! Vaše poptávka byla úspěšně odeslána. Naši specialisté vás budou kontaktovat co nejdříve.';
-                formFeedback.classList.add('success');
-
-                // Reset form fields
-                inquiryForm.reset();
-
-                // Restore submit button state
-                formSubmitBtn.disabled = false;
-                formSubmitBtn.textContent = originalBtnText;
-
-                // Auto-clear success message after 8 seconds
-                setTimeout(() => {
-                    formFeedback.style.display = 'none';
-                    // Restore default display behavior
-                    setTimeout(() => {
-                        formFeedback.style.display = '';
-                        formFeedback.className = 'form-feedback';
-                        formFeedback.textContent = '';
-                    }, 500);
-                }, 8000);
-
-            }, 1500);
+            formFeedback.textContent = 'Poptávka se otevře ve vašem e-mailovém programu, kde ji stačí odeslat. Pokud se nic neotevřelo, napište nám na asa@wo.cz nebo zavolejte na +420 494 534 315.';
+            formFeedback.classList.add('success');
         });
     }
 });
